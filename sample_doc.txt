@@ -1,0 +1,14 @@
+LangChain is a framework for building applications with large language models.
+It helps you combine LLMs with external data sources, tools, and memory.
+
+Retrieval-Augmented Generation (RAG) is a technique where you retrieve relevant
+information from a dataset and feed it to the LLM to improve accuracy.
+
+Task Decomposition is the process of breaking a large task into smaller subtasks.
+Embeddings are numerical representations of text used for similarity search.
+
+Cost-effective models like text-embedding-3-small for embeddings and gpt-4o-mini
+for generation help reduce API usage costs while maintaining good quality.
+
+A chatbot built with LangChain can answer questions by retrieving relevant
+chunks from documents and feeding them to an LLM.
